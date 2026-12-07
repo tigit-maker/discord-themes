@@ -8,3 +8,4 @@ If we are still working on it, the release date will not be announced.
 
 
 CHECK RELEASES FOR ACTUAL FILES.
+Releases are here in this link.
