@@ -23,3 +23,7 @@ if you already have it, nice.
 You will need “K-Sign” to install Kettu. Watch this video for the tutorial.
 
 https://youtu.be/3uKfkKRKUcI?si=w-Hs_sejxvzRZm5o
+
+
+
+Join the discord: https://discord.gg/vRUYYvfgz for any updates.
