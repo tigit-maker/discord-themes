@@ -1,4 +1,4 @@
-# literate-octo-guacamole
+# discord-themes
 Find all your favorite Discord themes here.
 WARNING: Some new uploads may not work. (These are for modded clients.)
 
